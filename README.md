@@ -54,7 +54,7 @@ md2pdf.exe myfolder/
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/yourusername/md2pdf-context
+git clone https://github.com/RedFeatherXO/md2pdf-context.git
 cd md2pdf-context
 bash scripts/install-unix.sh
 ```
