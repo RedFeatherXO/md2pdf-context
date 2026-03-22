@@ -226,6 +226,7 @@ npm run build:exe
 
 - Node.js >= 16 (not needed for `.exe`)
 - Internet connection during conversion (CDN: Mermaid, highlight.js, KaTeX)
+- **Note:** Currently, this tool has primarily been tested on Windows 10. Linux and macOS versions are provided but should be considered experimental.
 
 > **Offline mode:** Download the CDN assets and point to local files in a custom theme — see [wiki](../../wiki).
 
