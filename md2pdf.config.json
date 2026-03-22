@@ -1,0 +1,16 @@
+{
+  "theme": "github",
+  "format": "A4",
+  "landscape": false,
+  "margins": {
+    "top": "20mm",
+    "right": "20mm",
+    "bottom": "20mm",
+    "left": "20mm"
+  },
+  "mermaid": true,
+  "highlight": true,
+  "math": true,
+  "toc": false,
+  "tocDepth": 3
+}

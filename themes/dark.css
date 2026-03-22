@@ -1,0 +1,112 @@
+/* md2pdf-context — Dark Theme */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #c9d1d9;
+  background: #0d1117;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #e6edf3;
+}
+h1 { font-size: 2em; padding-bottom: .3em; border-bottom: 1px solid #21262d; }
+h2 { font-size: 1.5em; padding-bottom: .3em; border-bottom: 1px solid #21262d; }
+h3 { font-size: 1.25em; }
+h4 { font-size: 1em; }
+h5 { font-size: .875em; }
+h6 { font-size: .85em; color: #8b949e; }
+
+p { margin-top: 0; margin-bottom: 16px; }
+
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+strong { font-weight: 600; color: #e6edf3; }
+del { color: #8b949e; }
+
+code {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 85%;
+  background: #161b22;
+  border-radius: 3px;
+  padding: .2em .4em;
+  color: #ff7b72;
+  border: 1px solid #30363d;
+}
+
+pre {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 16px;
+  overflow: auto;
+  font-size: 85%;
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+pre code {
+  background: none;
+  padding: 0;
+  color: #e6edf3;
+  font-size: inherit;
+  border: none;
+}
+
+blockquote {
+  margin: 0 0 16px 0;
+  padding: 0 1em;
+  color: #8b949e;
+  border-left: 4px solid #3b434b;
+}
+
+table { border-collapse: collapse; width: 100%; margin: 0 0 16px 0; }
+th { background: #161b22; font-weight: 600; color: #e6edf3; }
+th, td { border: 1px solid #30363d; padding: 6px 13px; text-align: left; }
+tr:nth-child(even) { background: #161b22; }
+
+ul, ol { padding-left: 2em; margin-top: 0; margin-bottom: 16px; }
+li { margin: 4px 0; }
+
+hr { height: 2px; padding: 0; margin: 24px 0; background-color: #21262d; border: none; }
+img { max-width: 100%; height: auto; }
+
+li input[type="checkbox"] { margin-right: 6px; vertical-align: middle; }
+
+.mermaid { margin: 24px 0; text-align: center; background: #161b22; padding: 16px; border-radius: 6px; }
+.mermaid svg { max-width: 100%; height: auto; }
+
+nav.toc {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-bottom: 32px;
+}
+nav.toc h2 { margin-top: 0; font-size: 1em; border: none; padding: 0; }
+nav.toc a { color: #58a6ff; }
+
+/* ── Print / Page Break Rules ─────────────────────────────────────────────── */
+@media print {
+  .mermaid, pre, blockquote, table, img, figure {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
